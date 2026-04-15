@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מחקר שוק — מקורות לסרטוני נוף וטבע</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-badge">📊 מחקר שוק · אפריל 2026</div>
+      <h1>מקורות לרכישת סרטוני <span class="highlight">נוף וטבע</span></h1>
+      <p class="subtitle">מאגר של למעלה מ-<strong id="toolCount">0</strong> כלים — מ-Premium קולנועי ועד חינמי, AI, ארכיונים ועוד. הכל עם רישיון מסחרי.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="חיפוש לפי שם, מחיר, רישיון, הערות..." />
+      </div>
+      <div class="filter-info">
+        <span id="resultCount">—</span>
+        <button id="resetBtn" class="btn-reset">נקה סינון</button>
+      </div>
+    </section>
+
+    <section class="category-pills" id="categoryPills"></section>
+
+    <section class="tools-grid" id="toolsGrid"></section>
+
+    <div class="empty-state" id="emptyState" style="display:none">
+      <div class="empty-icon">🔍</div>
+      <h3>לא נמצאו תוצאות</h3>
+      <p>נסה מילת חיפוש אחרת או נקה את הסינון</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        מחקר שוק שנערך ב-<a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a>
+        · נתונים נכונים לאפריל 2026 · תמחור וזמינות עשויים להשתנות
+      </p>
+      <p class="footer-warning">
+        ⚠️ אימות תמיד את תנאי הרישיון הספציפיים של כל קליפ לפני שימוש מסחרי
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
